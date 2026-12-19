@@ -1,0 +1,40 @@
+/* Базовые стили для элементов обеих страниц. */
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  border: 0 solid;
+}
+
+body, h1, h2, h3, p, figure, ol, ul {
+  margin: 0;
+}
+
+ol, ul {
+  padding: 0;
+  list-style: none;
+}
+
+h1, h2, h3 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+strong {
+  font-weight: bolder;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}

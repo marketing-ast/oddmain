@@ -1,0 +1,20 @@
+{
+  "name": "oddkz",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsx src/render.tsx",
+    "test": "tsc --noEmit && tsx src/render.tsx --check",
+    "preview": "python -m http.server 4173 --bind 127.0.0.1 --directory docs"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3"
+  }
+}
